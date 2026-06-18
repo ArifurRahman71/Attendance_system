@@ -1,0 +1,168 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    height: 100vh;
+}
+
+/* Center container */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Glass card effect */
+.card {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    padding: 30px;
+    width: 360px;
+    border-radius: 15px;
+
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+    border: 1px solid rgba(255,255,255,0.2);
+
+    text-align: center;
+    color: white;
+}
+
+/* Title */
+.card h2 {
+    margin-bottom: 5px;
+}
+
+/* Inputs */
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+}
+
+/* Button */
+button {
+    margin-top: 15px;
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hover effect */
+button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(90deg, #43e97b, #38f9d7);
+}
+
+/* Label */
+label {
+    display: block;
+    text-align: left;
+    margin-top: 10px;
+    font-size: 14px;
+}
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #43cea2, #185a9d);
+    height: 100vh;
+}
+
+/* Page center */
+.page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Card design */
+.card {
+    background: white;
+    width: 380px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* Title */
+.card h2 {
+    margin-bottom: 5px;
+    color: #185a9d;
+}
+
+.sub {
+    color: gray;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+/* Labels */
+label {
+    display: block;
+    text-align: left;
+    margin-top: 12px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Inputs */
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+/* Button */
+button {
+    margin-top: 18px;
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.btn-dashboard {
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 10px 15px;
+
+    background: linear-gradient(90deg, #ff512f, #dd2476);
+    color: white;
+    text-decoration: none;
+
+    border-radius: 8px;
+    font-size: 14px;
+
+    transition: 0.3s;
+}
+
+.btn-dashboard:hover {
+    transform: scale(1.05);
+    background: linear-gradient(90deg, #24c6dc, #514a9d);
+}
+
+/* Hover effect */
+button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(90deg, #43e97b, #38f9d7);
+}

@@ -1,0 +1,27 @@
+body {
+    margin: 0;
+    font-family: Arial;
+
+    /* Background Image */
+    background: url("https://images.unsplash.com/photo-1529070538774-1843cb3265df") no-repeat center center fixed;
+    background-size: cover;
+
+    height: 100vh;
+}
+
+/* Dark overlay */
+body::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.6);
+}
+
+/* Content above overlay */
+.box, .card {
+    position: relative;
+    z-index: 1;
+}
